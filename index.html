@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkarduHub  Buy,Sell and Rent in Skardu</title>
+
+    <title> Find Your Dream Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/Skardu-Prop-logo.png" alt="">
+        </div>
+        <nav>
+            <a onclick="showPage('home',this)" class="active">Home</a>
+            <a onclick="showPage('properties',this)">Properties</a>
+            <a onclick="showPage('about',this)">About</a>
+            <a onclick="showPage('contact',this)">Contact</a>
+        </nav>
+        <a class="btn" onclick="showPage('contact')">Get Started →</a>
+    </header>
+
+    
+    <main id="home" class="page active">
+        <section class="hero">
+            <div class="hero-text">
+                <p style="letter-spacing:2px;color:var(--gold);font-weight:700">SKARDU , SHIGAR , KHAPLU , BETTER LIVING
+                </p>
+                <h1>Find Your<br>Dream Home<br><i>in Skardu</i></h1>
+                <p style="margin:12px 0;color:#555">Skardu ki best locations me modern homes, guest houses aur plots 
+                    sab ek jagah. Shangrila, Sadpara aur Airport Road ki prime properties.</p>
+                <div class="search-bar">
+                    <input type="text" id="homeSearch" placeholder="📍 Skardu, Shigar, Khaplu...">
+                    <select>
+                        <option>Any Type</option>
+                        <option>House</option>
+                        <option>Guest House</option>
+                        <option>Plot</option>
+                    </select>
+                    <button class="btn" onclick="showPage('properties')">🔍 Search</button>
+                </div>
+            </div>
+            <img src="./img/juma mesjid.jfif" alt=" House in Skardu">
+        </section>
+
+        <section class="features">
+            <div>
+                <h3>🏠 Verified Listings</h3>
+                <p>100% genuine Skardu listings.</p>
+            </div>
+            <div>
+                <h3>🛡️ Trusted & Secure</h3>
+                <p>Safe transactions.</p>
+            </div>
+            <div>
+                <h3>🎧 Expert Support</h3>
+                <p>Guidance at every step.</p>
+            </div>
+            <div>
+                <h3>❤️ Better Living</h3>
+                <p>Mountain view homes.</p>
+            </div>
+        </section>
+
+        <h2>Featured Properties</h2>
+        <section class="carousel">
+            <div class="slides" id="slides">
+                <img src="img/skardu-family-home.png" alt="Villa">
+                <img src="img/Shigri.jpg" alt="Interior">
+                <img src="img/best appartment skd.jpg" alt="Luxury Home">
+            </div><button class="car-btn" style="left:10px" onclick="moveSlide(-1)">‹</button><button class="car-btn"
+                style="right:10px" onclick="moveSlide(1)">›</button>
+        </section>
+
+        <div style="display:flex;justify-content:space-between">
+            <h2>Best Homes For You</h2><a onclick="showPage('properties')"
+                style="cursor:pointer;color:var(--navy);font-weight:700">View All Properties →</a>
+        </div><br>
+        <section class="grid">
+            <article class="card"><img src="img/guest  house.jpg"
+                    onclick="openLightbox(this.src)">
+                <div class="card-body">
+                    <h3>Khardrong Guest House</h3>
+                    <p>📍 Shangrila, Skardu • 4 Beds • 4 Baths • 50 Marla</p>
+                    <p><b>PKR 10 lac</b></p>
+                </div>
+            </article>
+            <article class="card"><img src="img/House skardu.jpg"
+                    onclick="openLightbox(this.src)">
+                <div class="card-body">
+                    <h3>Airport Road Guest House</h3>
+                    <p>📍 Airport Road, Skardu • 6 Rooms • 6 Baths</p>
+                    <p><b>PKR 85,000 /month</b></p>
+                </div>
+            </article>
+            <article class="card"><img src="img/rent house skd.jpg"
+                    onclick="openLightbox(this.src)">
+                <div class="card-body">
+                    <h3>Sadpara Road</h3>
+                    <p>📍 Sadpara, Skardu • 3 Beds • 2 Baths</p>
+                    <p><b>PKR 1.20 Cr</b></p>
+                </div>
+            </article>
+        </section>
+
+        <h2 style="margin-top:35px">FAQs - Accordion</h2>
+        <section>
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">How do I book a site visit in Skardu? <span>+</span></div>
+                <div class="faq-a">Contact form fill karo ya About page pe Calendar se appointment book karo. Call bhi
+                    kar sakte ho: 03467988091</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">Are listings verified? <span>+</span></div>
+                <div class="faq-a">Yes, har listing owner-verified aur documents checked hoti hai.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">Do you help with plots in Skardu? <span>+</span></div>
+                <div class="faq-a">Yes, Skardu, Shigar aur Khaplu me plots, houses aur guest houses sab available hain.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">Can I list my property? <span>+</span></div>
+                <div class="faq-a">Yes, Contact page pe form bharo ya WhatsApp karo 03467988091 pe.</div>
+            </div>
+        </section>
+
+        <h2 style="margin-top:30px">Share This Website</h2>
+        <div class="share">
+            <a href="https://wa.me/923467988091?text=Check%20SkarduHub%20-%20Find%20Your%20Dream%20Home%20in%20Skardu"
+                target="_blank">WhatsApp</a>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https://skarduhub.com" target="_blank">Facebook</a>
+            <a href="https://twitter.com/intent/tweet?text=SkarduHub%20-%20Find%20Your%20Dream%20Home%20in%20Skardu"
+                target="_blank">Twitter</a>
+            
+        </div>
+
+        <section class="cta">
+            <div>
+                <p>READY TO FIND YOUR PERFECT HOME IN SKARDU?</p>
+                <h2>Let's Now</h2>
+                <p>Call: 03467988091 • Skardu, Gilgit-Baltistan</p>
+            </div><a class="btn btn-gold" onclick="showPage('contact')">Get Started →</a>
+        </section>
+    </main>
+
+    
+    <main id="properties" class="page">
+        <h1 style="padding:30px 0 10px;color:var(--navy)">Explore Properties in Skardu</h1>
+        <p>Filter karo - Location, Type aur Status se. Image pe click karo to Lightbox khulega.</p><br>
+        <div class="search-bar">
+            <input type="text" id="searchLoc" placeholder="📍 Search - Skardu, Shigar, Khaplu, Sadpara"
+                oninput="filterProps()">
+            <select id="filterType" onchange="filterProps()">
+                <option value="All">All Types</option>
+                <option value="House">House</option>
+                <option value="Guest House">Guest House</option>
+                <option value="Plot">Plot</option>
+            </select>
+            <select id="filterStatus" onchange="filterProps()">
+                <option value="All">Sale / Rent</option>
+                <option value="Sale">For Sale</option>
+                <option value="Rent">For Rent</option>
+            </select>
+        </div><br>
+        <section class="grid">
+            <article class="card prop-card" data-loc="Shangrila Skardu" data-type="House" data-status="Sale"><img
+                    src="img/Shigri.jpg"
+                    onclick="openLightbox(this.src)">
+                <div class="card-body"><span>For Sale</span> <span style="float:right;cursor:pointer"
+                        onclick="fav(this)">♡</span>
+                    <h3>Shangrila Hotel House</h3>
+                    <p>Shangrila, Skardu • 4 Beds • 10 Marla</p>
+                    <p><b>PKR 3.50 Cr</b></p><a class="btn" onclick="showPage('contact')">Enquire →</a>
+                </div>
+            </article>
+            <article class="card prop-card" data-loc="Airport Road Skardu" data-type="Guest House" data-status="Rent">
+                <img src="img/family-house.jfif"
+                    onclick="openLightbox(this.src)">
+                <div class="card-body"><span>For Rent</span> <span style="float:right;cursor:pointer"
+                        onclick="fav(this)">♡</span>
+                    <h3>Airport Road House</h3>
+                    <p>Airport Road, Skardu • 6 Rooms</p>
+                    <p><b>PKR 15,000 /month</b></p><a class="btn" onclick="showPage('contact')">Enquire →</a>
+                </div>
+            </article>
+            <article class="card prop-card" data-loc="Sadpara Skardu" data-type="House" data-status="Sale"><img
+                    src="img/House skardu.jpg"
+                    onclick="openLightbox(this.src)">
+                <div class="card-body"><span>For Sale</span> <span style="float:right;cursor:pointer"
+                        onclick="fav(this)">♡</span>
+                    <h3>Sadpara Road</h3>
+                    <p>Sadpara, Skardu • 3 Beds</p>
+                    <p><b>PKR  80 lac</b></p><a class="btn" onclick="showPage('contact')">Enquire →</a>
+                </div>
+            </article>
+            <article class="card prop-card" data-loc="Shigar" data-type="House" data-status="Sale"><img
+                    src="img/Sale for .jpg"
+                    onclick="openLightbox(this.src)">
+                <div class="card-body"><span>For Rent</span> <span style="float:right;cursor:pointer"
+                        onclick="fav(this)">♡</span>
+                    <h3>Hargisa Side House</h3>
+                    <p>Shigar • 5 Beds • 1 Kanal</p>
+                    <p><b>PKR 10,000/Month</b></p><a class="btn" onclick="showPage('contact')">Enquire →</a>
+                </div>
+            </article>
+            <article class="card prop-card" data-loc="Khaplu" data-type="Guest House" data-status="Rent"><img
+                    src="img/722683596.jpg"
+                    onclick="openLightbox(this.src)">
+                <div class="card-body"><span>For Rent</span> <span style="float:right;cursor:pointer"
+                        onclick="fav(this)">♡</span>
+                    <h3>Khaplu Palace View Guest House</h3>
+                    <p>Khaplu • 4 Rooms</p>
+                    <p><b>PKR 50,000 /month</b></p><a class="btn" onclick="showPage('contact')">Enquire →</a>
+                </div>
+            </article>
+            <article class="card prop-card" data-loc="Skardu" data-type="Plot" data-status="Sale"><img
+                    src="img/comercial property.jfif"
+                    onclick="openLightbox(this.src)">
+                <div class="card-body"><span>For Sale</span> <span style="float:right;cursor:pointer"
+                        onclick="fav(this)">♡</span>
+                    <h3>Skardu City Plot - 10 Marla</h3>
+                    <p>Main Skardu City • 10 Marla</p>
+                    <p><b>PKR 75 Lac</b></p><a class="btn" onclick="showPage('contact')">Enquire →</a>
+                </div>
+            </article>
+        </section>
+        <h2 style="margin-top:35px">Gallery - Masonry + Lightbox</h2><br>
+        <section class="gallery">
+            <img src="img/722683596.jpg"
+                onclick="openLightbox(this.src)">
+            <img src="img/best appartment skd.jpg"
+                onclick="openLightbox(this.src)">
+            <img src="img/House skardu.jpg"
+                onclick="openLightbox(this.src)">
+            <img src="img/rent house skd.jpg"
+                onclick="openLightbox(this.src)">
+            <img src="img/Shigri.jpg"
+                onclick="openLightbox(this.src)">
+            <img src="img/family-house.jfif"
+                onclick="openLightbox(this.src)">
+        </section>
+    </main>
+
+   
+    <main id="about" class="page">
+        <section class="hero">
+            <div class="hero-text">
+                <p style="color:var(--gold);font-weight:700">WHY CHOOSE SKARDUHUB</p>
+                <h1>More Than Properties.<br><i>We Build Futures in Skardu.</i></h1>
+                <p style="margin:12px 0;color:#555">Skardu, Shigar aur Khaplu me buying, selling ya renting  hum
+                    process ko simple, transparent aur stress-free banate hain.</p>
+                <div style="display:flex;gap:25px;flex-wrap:wrap;margin-top:15px">
+                    <div>
+                        <h2>50+</h2>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div>
+                        <h2>70+</h2>
+                        <p>Properties</p>
+                    </div>
+                    <div>
+                        <h2>3</h2>
+                        <p>Cities Covered</p>
+                    </div>
+                    <div>
+                        <h2>98%</h2>
+                        <p>Success Rate</p>
+                    </div>
+                </div>
+                <br><a class="btn" onclick="showPage('properties')">Browse Properties →</a>
+            </div>
+            <img src="img/skardu-family-home.png" alt="Living Room">
+        </section>
+        <h2>Our Services in Skardu</h2><br>
+        <section class="grid">
+            <article class="card">
+                <div class="card-body">
+                    <h3>🏠 Buy A Home in Skardu</h3>
+                    <p>Verified listings, site visits aur legal help ke saath.</p>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-body">
+                    <h3>💰 Sell Your Property</h3>
+                    <p>Best price ke liye marketing aur buyer matching.</p>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-body">
+                    <h3>🔑 Rent / Guest House</h3>
+                    <p>Tourists aur locals ke liye easy rentals.</p>
+                </div>
+            </article>
+        </section>
+        <h2 style="margin-top:35px">Book Appointment - Google Calendar</h2>
+        <p style="margin:8px 0">Skardu me visit ke liye calendar se slot select karo ya call karo: <b>03467988091</b>
+        </p>
+        <iframe
+            src="https://calendar.google.com/calendar/embed?src=en.pakistan%23holiday%40group.v.calendar.google.com&ctz=Asia%2FKarachi"
+            style="border:0;width:100%;height:450px;border-radius:16px" frameborder="0" scrolling="no"></iframe>
+        <p style="margin-top:10px;color:#666">Note: Apna khud ka Google Calendar link yahan paste karo - Google Calendar
+            > Settings > Integrate Calendar > Embed Code</p>
+        <h2 style="margin-top:30px">Share Us</h2>
+        <div class="share"><a href="https://wa.me/923467988091?text=Check%20SkarduHub" target="_blank">WhatsApp</a><a
+                href="https://www.facebook.com/sharer/sharer.php?u=https://skarduhub.com" target="_blank">Facebook</a><a
+                href="https://twitter.com/intent/tweet?text=SkarduHub" target="_blank">X / Twitter</a><button
+                onclick="navigator.clipboard.writeText(location.href);alert('Link Copied!')">Copy Link</button></div>
+    </main>
+
+  
+    <main id="contact" class="page">
+        <h1 style="padding:30px 0 10px;color:var(--navy)">Let's Make It Happen  Skardu</h1>
+        <p>Form bharo ya WhatsApp karo, hum 24 hours me reply karenge.</p><br>
+        <div style="display:flex;gap:30px;flex-wrap:wrap">
+            <form id="contactForm" novalidate>
+                <label>Full Name </label><input type="text" id="name" required minlength="3"
+                    placeholder="Your Name"><span class="error" id="nameErr"></span>
+                <label>Email </label><input type="email" id="email" required placeholder="you@example.com"><span
+                    class="error" id="emailErr"></span>
+                <label>Phone </label><input type="tel" id="phone" required pattern="[0-9]{10,11}"
+                    placeholder="03467988091"><span class="error" id="phoneErr"></span>
+                <label>Interested In</label><select>
+                    <option>Buying</option>
+                    <option>Selling</option>
+                    <option>Renting</option>
+                    <option>Guest House</option>
+                </select>
+                <label>Message </label><textarea id="msg" required minlength="10" rows="4"
+                    placeholder="I am interested in Skardu property..."></textarea><span class="error"
+                    id="msgErr"></span>
+                <button class="btn btn-gold" type="submit">Send Message →</button>
+                <p id="successMsg" style="color:green;font-weight:700"></p>
+            </form>
+            <div style="flex:1;min-width:250px">
+                <h3>Get In Touch - SkarduHub</h3><br>
+                <p>📞 03467988091</p>
+                <p>💬 WhatsApp: <a href="https://wa.me/923467988091" target="_blank">Chat Now</a></p>
+                <p>✉️ hello@skarduhub.com</p>
+                <p>✉️ sagarsarwar091@gmail.com</p>
+                <p>📍 Main Bazaar Road, Skardu, Gilgit-Baltistan</p><br>
+                <h3>Office Hours</h3>
+                <p>Mon - Sat: 9 AM - 7 PM<br>Sun: Closed</p><br>
+                <h3>Book Visit</h3>
+                <p>Calendar se appointment book karo:</p><br>
+                <a class="btn" onclick="showPage('about')">Book via Calendar →</a>
+            </div>
+        </div>
+        <br><iframe src="https://www.google.com/maps?q=Skardu&output=embed"
+            style="border:0;width:100%;height:300px;border-radius:16px"></iframe>
+    </main>
+
+    <div id="lightbox" onclick="this.style.display='none'"><img id="lbImg" src=""></div>
+
+    <footer>
+        <div><b>SkarduHub</b>
+            <p>BUY , SELL , RENT , SKARDU</p>
+        </div>
+        <div><a onclick="showPage('home')">Home</a><br><a onclick="showPage('properties')">Properties</a><br><a
+                onclick="showPage('about')">About</a><br><a onclick="showPage('contact')">Contact</a></div>
+                
+        <div>📞 03467988091<br>✉️ hello@skarduhub.com<br><p>✉️ sagarsarwar091@gmail.com</p><br>📍 Skardu, Gilgit-Baltistan</div>
+        <div>© 2026 SkarduHub. All rights reserved.</div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
